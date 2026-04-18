@@ -1,0 +1,6 @@
+# requirements.txt — QoR Cut Classifier
+# Install with: pip install -r requirements.txt
+
+torch>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0          # only needed for CSV loading (dataset.py)
